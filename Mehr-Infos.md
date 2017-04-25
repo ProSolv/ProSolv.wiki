@@ -1,4 +1,4 @@
-## ProSolv - gemeinsam Probleme lösen und Kampagnen planen
+### ProSolv - gemeinsam Probleme lösen und Kampagnen planen
 
 Gewerkschaften, NGOs, Vereine und freie Aktivisten brauchen bessere Tools, um klug, basisdemokratisch und gemeinwohlorientiert Probleme zu lösen sowie selbstorganisiert Kampagnen zu planen und durchzuführen.
 
